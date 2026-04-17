@@ -123,13 +123,18 @@ do {
             cout << GREEN << "Pilih: " << RESET;
             cin >> urut;
 
-            if (urut == 1) {
-                quickSort(data, 0, MAX - 1, true);
-                cout << GREEN << "\nData berhasil diurutkan ASCENDING!\n" << RESET;
-            } else {
-                quickSort(data, 0, MAX - 1, false);
-                cout << RED << "\nData berhasil diurutkan DESCENDING!\n" << RESET;
-            }
+        if (urut == 1) {
+            quickSort(data, 0, MAX - 1, true);
+            cout << GREEN << "\nData berhasil diurutkan ASCENDING!\n" << RESET;
+        } 
+        else if (urut == 2) {
+            quickSort(data, 0, MAX - 1, false);
+            cout << GREEN << "\nData berhasil diurutkan DESCENDING!\n" << RESET;
+        } 
+        else {
+            cout << RED << "\nInput tidak valid! Harus 1 atau 2.\n" << RESET;
+            continue;
+        }
 
             tampilkan(data, MAX);
             break;
